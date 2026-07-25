@@ -21,4 +21,4 @@ Turning complex finance problems into clean code, one line at a time ☕
 
 ---
 
-*"Building systems that make finance simple"* 💻📊
+*"Building systems that make work simple"* 💻📊
