@@ -1,16 +1,24 @@
 ## Hi there 👋
 
-<!--
-**Senura031/Senura031** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Senura Liyanwala** - Full-Stack Developer building scalable enterprise systems.
 
-Here are some ideas to get you started:
+### 🔭 Currently Working On
+- **PRIME IT / PeLA** - Finance System
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Learning
+- Cloud & Networking ☁️
+- React.js • Spring Boot • Node.js • MySQL
+- iText PDF • JasperReports • Swagger
+
+### 📫 Connect With Me
+- [GitHub](https://github.com/Senura031)
+- [LinkedIn](https://linkedin.com/in/senura-liyanwala)
+- [Instagram](https://www.instagram.com/senuraliyanwala_?igsh=OWJ0eXJ4aDA5cXZw)
+- [Facebook](https://facebook.com/senura.liyanwala.9)
+
+### ⚡ Fun Fact
+Turning complex finance problems into clean code, one line at a time ☕
+
+---
+
+*"Building systems that make finance simple"* 💻📊
